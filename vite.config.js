@@ -4,4 +4,7 @@ import react from '@vitejs/plugin-react'
 export default defineConfig({
   plugins: [react()],
   base: '/Webdev_assign3/',
+  build: {
+    outDir: 'docs',
+  },
 })
